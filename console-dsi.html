@@ -1,0 +1,50 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Console de supervision · Yeshi Group × Yelema</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--nav:#02358A;--navd:#01245F;--red:#E8260C;--ink:#1B2233;--gr:#6B7280;--line:#E3E7EF;--bg:#F6F8FB;--sky:#E6EDF8;--ok:#0E9F6E;--warn:#D97706}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:14px;line-height:1.5}
+h1,h2,h3,.ft{font-family:Montserrat,Inter,sans-serif}
+a{color:var(--nav)}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top .in{max-width:1280px;margin:auto;display:flex;align-items:center;gap:14px;padding:10px 20px}
+.top img.y{height:34px}.top .sep{width:1px;height:26px;background:var(--line)}
+.top .t{font-weight:700;font-family:Montserrat}.top .s{color:var(--gr);font-size:12px}
+.top .back{margin-left:auto;font-size:13px;text-decoration:none;border:1px solid var(--line);padding:6px 12px;border-radius:20px}
+.wrap{max-width:1280px;margin:auto;padding:22px 20px 40px}
+.hero{display:flex;gap:16px;align-items:center;margin-bottom:18px}
+.hero .av{width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 2px 8px #0002}
+.hero h1{font-size:22px;color:var(--nav)}.hero p{color:var(--gr)}
+.tag{display:inline-block;font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;background:var(--sky);color:var(--nav)}
+.tag.r{background:#FDECE8;color:var(--red)}.tag.g{background:#E3F6EE;color:var(--ok)}.tag.o{background:#FEF3E2;color:var(--warn)}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+.grid{display:grid;gap:16px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.kpi b{display:block;font-family:Montserrat;font-size:22px;color:var(--nav)}.kpi span{color:var(--gr);font-size:12px}
+.btn{border:0;background:var(--nav);color:#fff;font-weight:600;padding:9px 14px;border-radius:9px;cursor:pointer;font-size:13px}
+.btn.l{background:#fff;color:var(--nav);border:1px solid var(--line)}.btn.r{background:var(--red)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:20px;padding:5px 12px;cursor:pointer;font-size:12px}
+.chip.on{background:var(--nav);color:#fff;border-color:var(--nav)}
+.note{font-size:11.5px;color:var(--gr);margin-top:18px;border-top:1px solid var(--line);padding-top:10px}
+table{width:100%;border-collapse:collapse}th{text-align:left;font-size:11px;color:var(--gr);text-transform:uppercase;letter-spacing:.04em;padding:8px;border-bottom:1px solid var(--line)}
+td{padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+tr.sel td{background:#F1F5FC}tbody tr{cursor:pointer}
+.bar{height:7px;background:var(--sky);border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--nav);border-radius:5px}
+@media(max-width:860px){.kpis{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr!important}.top .s{display:none}}
+</style></head><body>
+<div class="top"><div class="in"><img class="y" src="img/yeshi.png" alt="Yeshi Group"><div class="sep"></div>
+<div><div class="t">Console de supervision</div><div class="s">Démo DSI · Nadia</div></div>
+<a class="back" href="index.html">← Toutes les démos</a></div></div>
+<div class="wrap"><div class="hero"><img class="av" src="img/nadia.jpg" alt="Nadia"><div>
+<div><span class="tag">Nadia · Données et outils</span></div><h1>La vue du DSI : qui fait quoi, où, et avec quels droits</h1><p>Chaque filiale a son espace. Chaque Expert ne voit que ce qu&#x27;on lui ouvre. Chaque action est tracée, et tout ce qui sort attend une validation humaine.</p></div></div><div class="kpis"><div class="kpi"><b>5</b><span>espaces cloisonnés</span></div><div class="kpi"><b>6</b><span>actions tracées ce matin</span></div>
+<div class="kpi"><b>2</b><span>en attente de validation</span></div><div class="kpi"><b>1</b><span>accès refusé hors périmètre</span></div></div>
+<div class="grid cols" style="grid-template-columns:1fr 1.4fr"><div class="card"><h3 style="color:#02358A;margin-bottom:6px">Espaces et droits</h3><table><thead><tr><th>Espace</th><th>Utilisateurs</th><th>Experts</th></tr></thead><tbody><tr><td><b>Mr.Bricolage CI</b><div style="font-size:11px;color:#6B7280">Distribution</div></td><td>3</td><td style="font-size:12.5px">Fatima, Kouassi</td></tr><tr><td><b>Rimco Motors / KIA</b><div style="font-size:11px;color:#6B7280">Automobile</div></td><td>2</td><td style="font-size:12.5px">Kouassi</td></tr><tr><td><b>Côte d&#x27;Ivoire Sidérurgie</b><div style="font-size:11px;color:#6B7280">Industrie</div></td><td>2</td><td style="font-size:12.5px">Adjoua, Fatou</td></tr><tr><td><b>Entité BTP</b><div style="font-size:11px;color:#6B7280">Services</div></td><td>2</td><td style="font-size:12.5px">Adjoua, Fatou</td></tr><tr><td><b>Direction du groupe</b><div style="font-size:11px;color:#6B7280">Holding</div></td><td>4</td><td style="font-size:12.5px">Djénéba, Nadia</td></tr></tbody></table></div><div class="card"><div style="display:flex;justify-content:space-between;align-items:center"><h3 style="color:#02358A">Journal des actions</h3><div class="chips" style="margin:0" id="fl"></div></div><table style="margin-top:6px"><thead><tr><th>Heure</th><th>Qui</th><th>Action</th><th>État</th></tr></thead><tbody id="lg"></tbody></table></div></div>
+<div class="card" style="margin-top:16px"><h3 style="color:#02358A;margin-bottom:10px">Les règles, posées une fois par le DSI</h3><div class="grid" style="grid-template-columns:repeat(4,1fr)">
+<div style="background:#F6F8FB;border-radius:10px;padding:12px"><b>Connexions</b><p style="font-size:12.5px;color:#6B7280">Messagerie, fichiers, CRM : branchés par compte, avec les droits de ce compte, révocables à tout moment.</p></div>
+<div style="background:#F6F8FB;border-radius:10px;padding:12px"><b>Validation</b><p style="font-size:12.5px;color:#6B7280">Envoi, publication, paiement, suppression : jamais sans l'accord d'une personne habilitée.</p></div>
+<div style="background:#F6F8FB;border-radius:10px;padding:12px"><b>Cloisonnement</b><p style="font-size:12.5px;color:#6B7280">Les données d'une filiale ne sont pas visibles depuis une autre.</p></div>
+<div style="background:#F6F8FB;border-radius:10px;padding:12px"><b>Secrets</b><p style="font-size:12.5px;color:#6B7280">Aucun mot de passe ne transite par les Experts.</p></div></div></div>
+<p class="note">Espaces, utilisateurs et journal sont des exemples construits pour la démonstration. Les modalités techniques (hébergement, connexion à l'annuaire, réversibilité) se détaillent avec le DSI en séance.</p></div><script>const L=[["09:02", "Fatima", "Mr.Bricolage CI", "Fiche produit « Perceuse 18 V » rédigée", "Brouillon", ""], ["09:15", "Kouassi", "Rimco Motors / KIA", "Rappel d'essai préparé pour un client", "Attend validation", "o"], ["09:21", "Responsable commercial", "Rimco Motors / KIA", "Rappel validé puis envoyé", "Envoyé", "g"], ["09:40", "Adjoua", "Côte d'Ivoire Sidérurgie", "Accès demandé au dossier Paie", "Refusé : hors périmètre", "r"], ["10:05", "Fatou", "Entité BTP", "Attestation de travail préparée", "Attend signature RH", "o"], ["10:12", "Nadia", "Direction du groupe", "Tableau des effectifs mis à jour", "Lecture seule", ""]];let F='Tout';
+function d(){const fs=['Tout','Attend validation','Envoyé','Refusé'];document.getElementById('fl').innerHTML=fs.map(f=>`<span class="chip ${f==F?'on':''}" onclick="F='${f}';d()">${f}</span>`).join('');
+document.getElementById('lg').innerHTML=L.filter(l=>F=='Tout'||l[4].startsWith(F)).map(l=>`<tr><td>${l[0]}</td><td><b>${l[1]}</b><div style="font-size:11px;color:#6B7280">${l[2]}</div></td><td style="font-size:12.5px">${l[3]}</td><td><span class="tag ${l[5]}">${l[4]}</span></td></tr>`).join('')}d();</script></body></html>

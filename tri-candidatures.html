@@ -1,0 +1,55 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tri des candidatures · Yeshi Group × Yelema</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--nav:#02358A;--navd:#01245F;--red:#E8260C;--ink:#1B2233;--gr:#6B7280;--line:#E3E7EF;--bg:#F6F8FB;--sky:#E6EDF8;--ok:#0E9F6E;--warn:#D97706}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:14px;line-height:1.5}
+h1,h2,h3,.ft{font-family:Montserrat,Inter,sans-serif}
+a{color:var(--nav)}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top .in{max-width:1280px;margin:auto;display:flex;align-items:center;gap:14px;padding:10px 20px}
+.top img.y{height:34px}.top .sep{width:1px;height:26px;background:var(--line)}
+.top .t{font-weight:700;font-family:Montserrat}.top .s{color:var(--gr);font-size:12px}
+.top .back{margin-left:auto;font-size:13px;text-decoration:none;border:1px solid var(--line);padding:6px 12px;border-radius:20px}
+.wrap{max-width:1280px;margin:auto;padding:22px 20px 40px}
+.hero{display:flex;gap:16px;align-items:center;margin-bottom:18px}
+.hero .av{width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 2px 8px #0002}
+.hero h1{font-size:22px;color:var(--nav)}.hero p{color:var(--gr)}
+.tag{display:inline-block;font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;background:var(--sky);color:var(--nav)}
+.tag.r{background:#FDECE8;color:var(--red)}.tag.g{background:#E3F6EE;color:var(--ok)}.tag.o{background:#FEF3E2;color:var(--warn)}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+.grid{display:grid;gap:16px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.kpi b{display:block;font-family:Montserrat;font-size:22px;color:var(--nav)}.kpi span{color:var(--gr);font-size:12px}
+.btn{border:0;background:var(--nav);color:#fff;font-weight:600;padding:9px 14px;border-radius:9px;cursor:pointer;font-size:13px}
+.btn.l{background:#fff;color:var(--nav);border:1px solid var(--line)}.btn.r{background:var(--red)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:20px;padding:5px 12px;cursor:pointer;font-size:12px}
+.chip.on{background:var(--nav);color:#fff;border-color:var(--nav)}
+.note{font-size:11.5px;color:var(--gr);margin-top:18px;border-top:1px solid var(--line);padding-top:10px}
+table{width:100%;border-collapse:collapse}th{text-align:left;font-size:11px;color:var(--gr);text-transform:uppercase;letter-spacing:.04em;padding:8px;border-bottom:1px solid var(--line)}
+td{padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+tr.sel td{background:#F1F5FC}tbody tr{cursor:pointer}
+.bar{height:7px;background:var(--sky);border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--nav);border-radius:5px}
+@media(max-width:860px){.kpis{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr!important}.top .s{display:none}}
+</style></head><body>
+<div class="top"><div class="in"><img class="y" src="img/yeshi.png" alt="Yeshi Group"><div class="sep"></div>
+<div><div class="t">Tri des candidatures</div><div class="s">Démo RH · Adjoua</div></div>
+<a class="back" href="index.html">← Toutes les démos</a></div></div>
+<div class="wrap"><div class="hero"><img class="av" src="img/adjoua.jpg" alt="Adjoua"><div>
+<div><span class="tag">Adjoua · Recrutement</span></div><h1>Tri des candidatures : Chargé(e) RH, entité BTP du groupe</h1><p>Une vraie offre publiée par le groupe. Adjoua applique la grille validée par la RH, classe les dossiers, explique chaque note et prépare les questions d&#x27;entretien.</p></div></div><div class="kpis"><div class="kpi"><b>8</b><span>candidatures reçues</span></div><div class="kpi"><b id="ks">0</b><span>en shortlist (seuil réglable)</span></div>
+<div class="kpi"><b>5</b><span>critères pondérés</span></div><div class="kpi"><b>0</b><span>réponse envoyée sans validation</span></div></div>
+<div class="grid cols" style="grid-template-columns:1.25fr 1fr"><div class="card"><div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px"><h3 style="color:#02358A">Classement</h3>
+<label style="font-size:12px;color:#6B7280">Seuil de shortlist : <b id="sv">70</b>/100 <input type="range" min="40" max="90" value="70" id="seuil" oninput="draw()"></label></div>
+<table style="margin-top:6px"><thead><tr><th>Candidat</th><th>Parcours</th><th style="width:150px">Score</th><th></th></tr></thead><tbody id="tb"></tbody></table></div>
+<div class="card" id="fc"></div></div>
+<div class="card" style="margin-top:16px"><h3 style="color:#02358A;margin-bottom:8px">La grille appliquée</h3><div class="grid" style="grid-template-columns:repeat(5,1fr)"><div style="background:#F6F8FB;border-radius:10px;padding:10px"><b style="font-size:20px;color:#02358A;font-family:Montserrat">30</b><div style="font-size:12px">Expérience RH généraliste</div></div><div style="background:#F6F8FB;border-radius:10px;padding:10px"><b style="font-size:20px;color:#02358A;font-family:Montserrat">20</b><div style="font-size:12px">Secteur BTP ou industrie</div></div><div style="background:#F6F8FB;border-radius:10px;padding:10px"><b style="font-size:20px;color:#02358A;font-family:Montserrat">20</b><div style="font-size:12px">Droit du travail ivoirien et CNPS</div></div><div style="background:#F6F8FB;border-radius:10px;padding:10px"><b style="font-size:20px;color:#02358A;font-family:Montserrat">15</b><div style="font-size:12px">Paie et administration du personnel</div></div><div style="background:#F6F8FB;border-radius:10px;padding:10px"><b style="font-size:20px;color:#02358A;font-family:Montserrat">15</b><div style="font-size:12px">Diplôme RH ou droit (Bac+4/5)</div></div></div></div>
+<p class="note">Offre : « Chargé(e) des Ressources Humaines (CRH), entité BTP, Abidjan », publiée par une entité du pôle services du Groupe Yeshi sur emploi.ci (29 juin 2026). Les candidats A à H sont des profils d'exemple, anonymisés ; avec vos dossiers, Adjoua lit les CV et lettres reçus. La grille est proposée par Adjoua et validée par la RH avant le tri.</p></div><script>const K=[["Expérience RH généraliste", 30], ["Secteur BTP ou industrie", 20], ["Droit du travail ivoirien et CNPS", 20], ["Paie et administration du personnel", 15], ["Diplôme RH ou droit (Bac+4/5)", 15]],C=[["Candidat A", "Chargée RH, entreprise de BTP, 5 ans", [27, 20, 17, 12, 15], "Profil le plus proche du poste : 5 ans de RH sur chantiers, gestion des contrats journaliers et des déclarations CNPS.", ["Comment avez-vous géré la pointe d'embauche des journaliers sur un chantier ?", "Un exemple de litige avec l'Inspection du travail ?"]], ["Candidat B", "Assistant RH, groupe industriel, 4 ans", [22, 16, 16, 14, 12], "Solide en paie et administration ; moins d'autonomie sur le recrutement.", ["Quelle part du recrutement avez-vous menée seul ?", "Volume de bulletins traités par mois ?"]], ["Candidat C", "Chargée RH, distribution, 6 ans", [28, 8, 16, 13, 15], "Très expérimentée, mais sans expérience de chantier : à tester sur la gestion des équipes terrain.", ["Comment vous adapteriez-vous à des équipes de chantier ?"]], ["Candidat D", "Juriste droit social, cabinet, 3 ans", [14, 6, 20, 6, 15], "Excellente en droit du travail, peu d'expérience opérationnelle RH.", ["Avez-vous déjà tenu un dossier du personnel complet ?"]], ["Candidat E", "Gestionnaire paie, BTP, 3 ans", [15, 18, 12, 15, 9], "Bonne connaissance du secteur ; profil plus paie que RH généraliste.", ["Quelles missions RH hors paie avez-vous portées ?"]], ["Candidat F", "Stagiaire RH, banque, 1 an", [6, 0, 8, 6, 12], "Trop junior pour le poste ; à garder pour un poste d'assistant.", []], ["Candidat G", "Responsable administratif, PME, 8 ans", [18, 10, 12, 12, 6], "Polyvalent ; expérience RH partielle, sans diplôme RH.", ["Quelle part de votre poste était RH ?"]], ["Candidat H", "Chargé RH, mine, 4 ans", [24, 17, 15, 11, 15], "Environnement de terrain proche du BTP ; bonne base CNPS.", ["Comment organisiez-vous la sécurité et les visites médicales ?"]]];
+let S=0;C.forEach(c=>c.t=c[2].reduce((a,b)=>a+b,0));C.sort((a,b)=>b.t-a.t);
+function draw(){const s=+document.getElementById('seuil').value;document.getElementById('sv').textContent=s;document.getElementById('ks').textContent=C.filter(c=>c.t>=s).length;
+document.getElementById('tb').innerHTML=C.map((c,i)=>`<tr class="${i==S?'sel':''}" onclick="S=${i};draw()"><td><b>${c[0]}</b></td><td style="font-size:12.5px">${c[1]}</td><td><div style="display:flex;gap:8px;align-items:center"><div class="bar" style="flex:1"><i style="width:${c.t}%;background:${c.t>=s?'#02358A':'#9CA3AF'}"></i></div><b>${c.t}</b></div></td><td>${c.t>=s?'<span class="tag g">Shortlist</span>':''}</td></tr>`).join('');
+const c=C[S];document.getElementById('fc').innerHTML=`<span class="tag">${c[0]}</span><h3 style="margin:6px 0;color:#02358A">${c[1]}</h3><div style="font-size:28px;font-weight:800;font-family:Montserrat;color:${c.t>=s?'#0E9F6E':'#6B7280'}">${c.t}<span style="font-size:14px">/100</span></div>
+${K.map(([n,w],j)=>`<div style="margin-top:8px"><div style="display:flex;justify-content:space-between;font-size:12px"><span>${n}</span><b>${c[2][j]}/${w}</b></div><div class="bar"><i style="width:${c[2][j]/w*100}%"></i></div></div>`).join('')}
+<p style="margin-top:12px;font-size:13px"><b>Avis d'Adjoua.</b> ${c[3]}</p>${c[4].length?`<div style="margin-top:10px;background:#E6EDF8;border-radius:10px;padding:10px;font-size:12.5px"><b>Questions d'entretien préparées</b><ul style="margin:4px 0 0 18px">${c[4].map(q=>`<li>${q}</li>`).join('')}</ul></div>`:''}
+<div style="display:flex;gap:8px;margin-top:12px"><button class="btn" onclick="this.textContent='✓ Invitation préparée';this.disabled=true">Préparer l'invitation</button><button class="btn l" onclick="this.textContent='✓ Réponse préparée';this.disabled=true">Préparer une réponse</button></div>`}
+draw();</script></body></html>
